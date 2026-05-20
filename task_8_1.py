@@ -1,9 +1,9 @@
 def fact2(n):
-    f = 1
+    fa = 1
     for i in range(n,0,-2):
-        f *=i
+        fa *=i
     
-    return f
+    return fa
 
 numb = [1, 6, 7 ,9, 12]
 
