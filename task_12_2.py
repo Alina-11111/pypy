@@ -49,7 +49,7 @@ class Triangle(Figure):
     
     def perimetr(self):
         p1, p2, p3 = self.side_tri()
-        return  p1 + p2 + p2
+        return  p1 + p2 + p3
     
     
     def area(self):
