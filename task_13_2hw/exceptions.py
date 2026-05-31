@@ -1,0 +1,3 @@
+class CalculatorExceptions(Exception):
+    pass
+
