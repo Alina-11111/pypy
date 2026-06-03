@@ -22,11 +22,8 @@ def run_prog(minutes, name_step):
     print(f'\nначало {name_step} - {minutes} мин.')
     
     for i in gen_timer(minutes):
-        #h = i.seconds // 3600
-        #m = (i.seconds % 3600) // 60
-        #s = i.seconds % 60
-       
-        print(i)#print(f' {h:02d}:{m:02d}:{s:02d}')
+        print(i)
+        
     print(f'\nКонец этапа: {name_step}')
  
 if __name__ == '__main__':
